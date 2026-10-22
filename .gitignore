@@ -218,3 +218,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Raw FAA export (151 MB, over GitHub's 100 MB limit); download it as described in README.md
+data/Public.xlsx
