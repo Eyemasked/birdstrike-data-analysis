@@ -158,7 +158,7 @@ venv/
 ENV/
 env.bak/
 venv.bak/
-pythonconfig.json
+pyright.json
 
 # Spyder project settings
 .spyderproject
