@@ -1,7 +1,7 @@
 """Basic exploratory data analysis of the FAA wildlife strike database.
 
 Prints summary tables to stdout and saves charts to figures/.
-Run with: .venv/bin/python eda.py
+Run with: uv run eda.py
 """
 
 from pathlib import Path
