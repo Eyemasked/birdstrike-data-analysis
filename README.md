@@ -23,11 +23,10 @@ We will just be working with what was downloaded in the parquet file, we will be
 ## Setup
 
 ```sh
-uv venv .venv
-uv pip install -r requirements.txt
+uv sync
 ```
 
-(or `python -m venv .venv && .venv/bin/pip install -r requirements.txt`)
+This creates `.venv` if needed and installs the exact versions pinned in `uv.lock`.
 
 Load the data with:
 
