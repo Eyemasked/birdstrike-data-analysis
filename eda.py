@@ -81,7 +81,7 @@ def hbar(series: pd.Series, title: str, xlabel: str, name: str) -> None:
     """Horizontal bar chart of a value_counts-style series, largest at top."""
     series = series.iloc[::-1]
     fig, ax = plt.subplots(figsize=(8, 0.32 * len(series) + 1.2))
-    ax.barh(series.index.astype(str), series.values, color=BLUE, height=0.7)
+    ax.barh(series.index.astype(str), series.to_numpy(), color=BLUE, height=0.7)
     ax.grid(axis="y", visible=False)
     ax.set_title(title)
     ax.set_xlabel(xlabel)
@@ -105,7 +105,7 @@ def overview(df: pd.DataFrame) -> None:
 def missingness(df: pd.DataFrame) -> None:
     section("Missing values (columns with any missing, worst 25)")
     missing = df.isna().mean().sort_values(ascending=False)
-    missing = missing[missing > 0]
+    missing = missing.loc[missing > 0]
     print((missing.head(25) * 100).round(1).astype(str).add("%").to_string())
 
     top = missing.head(30) * 100
@@ -122,14 +122,14 @@ def over_time(df: pd.DataFrame) -> None:
     yearly = df.groupby("INCIDENT_YEAR").size()
     print(yearly.to_string())
 
-    last_year = yearly.index.max()
+    last_year = yearly.index[-1]
     complete = yearly.drop(last_year)
     fig, ax = plt.subplots(figsize=(9, 4))
-    ax.plot(complete.index, complete.values, color=BLUE, linewidth=2)
-    ax.plot(complete.index[-1], complete.values[-1], "o", color=BLUE, markersize=6)
+    ax.plot(complete.index, complete.to_numpy(), color=BLUE, linewidth=2)
+    ax.plot(complete.index[-1], complete.to_numpy()[-1], "o", color=BLUE, markersize=6)
     ax.annotate(
-        f"{complete.values[-1]:,}",
-        (complete.index[-1], complete.values[-1]),
+        f"{complete.to_numpy()[-1]:,}",
+        (complete.index[-1], complete.to_numpy()[-1]),
         textcoords="offset points",
         xytext=(-8, 8),
         ha="right",
@@ -171,7 +171,7 @@ def over_time(df: pd.DataFrame) -> None:
         "Dec",
     ]
     fig, ax = plt.subplots(figsize=(9, 4))
-    ax.bar(months, monthly.values, color=BLUE, width=0.7)
+    ax.bar(months, monthly.to_numpy(), color=BLUE, width=0.7)
     ax.grid(axis="x", visible=False)
     ax.set_title(f"Average strikes per month, 2009–{last_year - 1}")
     ax.set_ylabel("Reports per month")
