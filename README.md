@@ -18,6 +18,7 @@ unzip database_excel.zip -d data/ && rm database_excel.zip
 ```
 
 The FAA updates the database roughly weekly, so a new download may have more rows.
+We will just be working with what was downloaded in the parquet file, we will be working with a static database
 
 ## Setup
 
