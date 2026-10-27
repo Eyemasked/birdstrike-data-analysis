@@ -2,3 +2,4 @@ pandas
 pyarrow
 openpyxl
 python-calamine
+matplotlib
