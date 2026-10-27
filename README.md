@@ -28,12 +28,6 @@ the project, so the packages it installs never mix with the rest of your system.
 
 ### 1. Install uv (once per computer)
 
-macOS / Linux:
-
-```sh
-curl -LsSf https://astral.sh/uv/install.sh | sh
-```
-
 Windows (PowerShell):
 
 ```powershell
