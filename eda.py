@@ -18,13 +18,14 @@ ROOT = Path(__file__).parent
 DATA_PATH = ROOT / "data" / "strikes.parquet"
 FIG_DIR = ROOT / "figures"
 
-# Neutral ink and a single-hue blue ramp (light to dark) for magnitude.
-SURFACE = "#fcfcfb"
-TEXT = "#0b0b0b"
-TEXT_MUTED = "#52514e"
-GRID = "#e4e3df"
-BLUE = "#2a78d6"
-BLUE_RAMP = ["#c5dbf5", "#8db8ea", "#5596de", "#2a78d6", "#1a5aa8"]
+# Dark theme: black surface, light ink, and a single-hue blue ramp
+# (dim to bright) for magnitude, so the most severe level stands out.
+SURFACE = "#000000"
+TEXT = "#f2f2f0"
+TEXT_MUTED = "#a8a7a3"
+GRID = "#2a2a28"
+BLUE = "#4a90e2"
+BLUE_RAMP = ["#1a4a85", "#2a69b8", "#3d86de", "#6ea6ea", "#a9cbf3"]
 
 # FAA damage codes, in order of severity.
 DAMAGE_LABELS = {
