@@ -60,10 +60,10 @@ def breakdowns(destroyed: pd.DataFrame) -> None:
         ("TIME_OF_DAY", "Time of day"),
     ]:
         section(title)
-        print(destroyed[column].value_counts(dropna=False).head(15).to_string())
+        print(destroyed[column].value_counts(dropna=False).to_string())
 
     hbar(
-        destroyed.SPECIES.value_counts().head(15),
+        destroyed.SPECIES.value_counts(),
         "Species involved in strikes that destroyed the aircraft",
         "Reports",
         "destroyed_species.png",
