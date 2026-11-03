@@ -9,6 +9,7 @@ Steps:
 
 Run with: uv run scripts/datacleaning.py
 """
+
 from pathlib import Path
 
 import pandas as pd
@@ -25,6 +26,13 @@ before = len(df)
 df = df.dropna(subset=["DAMAGE_LEVEL"])
 print(f"dropped {before - len(df):,} rows with no DAMAGE_LEVEL")
 print(df.DAMAGE_LEVEL.value_counts().to_string())
+
+# Flag substantial (S) or destroyed (D) damage as severe.
+df["SEVERE_DAMAGE"] = df["DAMAGE_LEVEL"].isin(["S", "D", "M?"]).astype("int8")
+print(
+    f"SEVERE_DAMAGE: {df.SEVERE_DAMAGE.sum():,} severe "
+    f"({df.SEVERE_DAMAGE.mean():.2%} of rows)"
+)
 
 df.to_parquet(DST, index=False, compression="zstd")
 print(f"wrote {len(df):,} rows to {DST.relative_to(ROOT)}")
