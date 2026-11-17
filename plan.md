@@ -26,3 +26,9 @@ Question: Do birds that damage aircraft weigh more than the parts were certified
 - Split all strikes into different mass bins
 - Calculate damage rate
 - Calculate the share of the damage of the part caused by birds above the weight limit
+
+## Trends over time
+
+## Sanity Checks
+
+## Write Up
