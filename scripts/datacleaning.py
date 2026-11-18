@@ -28,7 +28,7 @@ print(f"dropped {before - len(df):,} rows with no DAMAGE_LEVEL")
 print(df.DAMAGE_LEVEL.value_counts().to_string())
 
 # Flag substantial (S) or destroyed (D) damage as severe.
-df["SEVERE_DAMAGE"] = df["DAMAGE_LEVEL"].isin(["S", "D", "M?"]).astype("int8")
+df["SEVERE_DAMAGE"] = df["DAMAGE_LEVEL"].isin(["S", "D"]).astype("int8")
 print(
     f"SEVERE_DAMAGE: {df.SEVERE_DAMAGE.sum():,} severe "
     f"({df.SEVERE_DAMAGE.mean():.2%} of rows)"

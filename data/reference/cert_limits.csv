@@ -1,0 +1,5 @@
+part,strike_columns,limit_lb,limit_kg,regulation,effective_year,notes
+airframe,NOSE;RAD;WING_ROT;FUSE,4,1.81,14 CFR 25.571,,UNVERIFIED - from memory; confirm text and speed condition in eCFR
+windshield,WINDSHLD,4,1.81,14 CFR 25.775,,UNVERIFIED - from memory; confirm in eCFR
+tail,TAIL,8,3.63,14 CFR 25.631,,UNVERIFIED - from memory; confirm in eCFR
+engine,ENG1;ENG2;ENG3;ENG4,4,1.81,14 CFR 33.76,,UNVERIFIED - large single bird is 4/6/8 lb depending on inlet area; 4 lb is the floor; also medium-flock and small-bird tests
