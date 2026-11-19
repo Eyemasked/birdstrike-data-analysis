@@ -133,6 +133,43 @@ and compares every cell against the Parquet file. It should end with `RESULT: PA
   2015. The per-part `DAM_*` flags stay consistent. `SIZE` is assigned from the
   species, not reported by pilots.
 
+## Part 1: where strikes hurt aircraft, by part and by height
+
+**Question:** which aircraft parts are damaged by bird strikes, and at what
+height above ground is a strike most likely to cause damage?
+
+```sh
+uv run part_damage.py                     # tables to stdout, figures/part1_*.png
+```
+
+| Figure | Contents |
+|---|---|
+| `figures/part1_parts.png` | Strikes and damage per part, and damage rate per part (large vs. small airplanes) |
+| `figures/part1_height.png` | Strikes and damage rate by height band (large vs. small airplanes) |
+| `figures/part1_part_height_heatmap.png` | Damage rate by part × height band (large airplanes) |
+
+Findings are in [`findings/part1.md`](findings/part1.md).
+
+Method notes:
+
+- **Strikes:** bird strikes 2009–2025 with a damage level recorded. When
+  `DAMAGE_LEVEL` is blank no part is ever flagged damaged, so those 12% of
+  reports are dropped (as in Part 2).
+- **Aircraft:** airplanes over 5,700 kg (`AC_MASS` 3–5) are the main group;
+  small airplanes (`AC_MASS` 1–2) are a comparison.
+- **Parts:** a part counts as struck if its `STR_` or `DAM_` flag is set.
+  Engines 1–4 count as one part, "Engine". A strike can hit several parts.
+- **Outcomes:** *damaged* is the part's `DAM_` flag (coded the same way
+  2009–2025). *Serious* is part damaged and flight affected (aborted take-off,
+  precautionary landing or engine shutdown), as in Part 2. Substantial/destroyed
+  is shown for 2009–2015 only as a check. Rates have 95% Wilson intervals;
+  cells with fewer than 30 strikes are not shown.
+- **Height:** `HEIGHT` is feet above ground; 0 means on the runway. It is
+  missing for 35% of strikes (17% in 2009, 46% in 2025), almost always together
+  with a missing or "Arrival"/"Departure" phase of flight. Strikes without a
+  height are a separate "Not reported" row in the tables and left out of the
+  figures.
+
 ## Part 2: bird mass vs. certification limits
 
 **Question:** do the birds that damage aircraft weigh more than each part was
@@ -144,6 +181,8 @@ uv run python -I scripts/fill_species_mass.py data/external/AVONET2_eBird.csv \
     data/external/ebird_taxonomy_2021.csv data/external/ebird_taxonomy_2026.csv
 uv run mass_vs_cert.py                    # tables to stdout, figures/mass_*.png
 ```
+
+Findings are in [`findings/part2.md`](findings/part2.md).
 
 | File | Contents |
 |---|---|
