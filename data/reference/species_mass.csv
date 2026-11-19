@@ -1,110 +1,110 @@
 species,species_id,strikes,damaging_strikes,scientific_name,mass_kg,mass_min_kg,mass_max_kg,is_group,source
-Canada goose,J2204,1102,200,,,,,,
-Red-tailed hawk,K3302,3548,198,,,,,,
-Turkey vulture,K1002,1009,194,,,,,,
-Gulls,NE1,2274,131,,,,,,
-Mallard,J2109,1056,93,,,,,,
-Black vulture,K1001,380,80,,,,,,
-Mourning dove,O2205,14820,75,,,,,,
-Hawks,K33,793,69,,,,,,
-American robin,Z6007,2496,61,,,,,,
-Bald eagle,K3201,478,55,,,,,,
-Rock pigeon,O2111,3098,51,,,,,,
-Ducks,J21,323,49,,,,,,
-Osprey,K2001,577,45,,,,,,
-New World vultures,K1,187,43,,,,,,
-Northern pintail,J2104,264,39,,,,,,
-European starling,YL001,4876,38,,,,,,
-Herring gull,NE101,1236,38,,,,,,
-Ring-billed gull,NE104,1645,37,,,,,,
-White-headed gull complex,NE141,477,37,,,,,,
-American coot,M7005,443,36,,,,,,
-Geese,J22,201,36,,,,,,
-Snow goose,J2202,124,34,,,,,,
-Great blue heron,I1102,452,34,,,,,,
-Greater white-fronted goose,J2210,105,29,,,,,,
-Double-crested cormorant,H4105,208,25,,,,,,
-Killdeer,N5111,10003,24,,,,,,
-Sandhill crane,M4001,138,22,,,,,,
-Gadwall,J2134,136,22,,,,,,
-Perching birds (y),Y,1817,19,,,,,,
-Northern shoveler,J2131,148,19,,,,,,
-American kestrel,K5114,8680,19,,,,,,
-American barn owl,R1101,1771,18,,,,,,
-Great horned owl,R2203,384,17,,,,,,
-Snowy owl,R2001,333,17,,,,,,
-Swainson's hawk,K3305,231,16,,,,,,
-Barn swallow,YI005,10879,16,,,,,,
-Doves,O22,781,15,,,,,,
-Eastern meadowlark,ZT001,4847,15,,,,,,
-American wigeon,J2103,120,15,,,,,,
-Horned lark,YH004,9026,15,,,,,,
-Western cattle egret,I1301,951,15,,,,,,
-California gull,NE121,319,14,,,,,,
-Blue-winged teal,J2107,102,14,,,,,,
-Anhinga,H51,73,14,,,,,,
-American white pelican,H2003,33,14,,,,,,
-Peregrine falcon,K5102,548,14,,,,,,
-Lesser scaup,J2139,98,14,,,,,,
-Swainson's thrush,Z6004,967,13,,,,,,
-Glaucous-winged gull,NE106,188,12,,,,,,
-Chimney swift,T1002,1993,11,,,,,,
-Western gull,NE120,181,11,,,,,,
-Ruddy duck,J2140,121,11,,,,,,
-Ring-necked duck,J2112,64,11,,,,,,
-Green-winged teal,J2106,161,11,,,,,,
-Wild turkey,L6001,97,11,,,,,,
-Western meadowlark,ZT002,2702,11,,,,,,
-Broad-winged hawk,K3313,66,10,,,,,,
-Brown pelican,H2002,62,10,,,,,,
-Snow goose/Ross's goose complex,J2216,47,10,,,,,,
-Varied thrush,Z6017,149,9,,,,,,
-Tundra swan,J2303,21,9,,,,,,
-Western/Clark's grebe complex,F1009,37,9,,,,,,
-Wood duck,J2114,114,9,,,,,,
-Canvasback,J2136,27,8,,,,,,
-American crow,YM1102,483,8,,,,,,
-Northern flicker,X6101,217,8,,,,,,
-Sparrows,ZX3,2264,8,,,,,,
-Common loon,E1001,42,8,,,,,,
-Yellow-billed cuckoo,Q2101,174,7,,,,,,
-Rough-legged hawk,K3303,104,7,,,,,,
-Pacific golden-plover,N5122,1109,7,,,,,,
-Franklin's gull,NE112,256,7,,,,,,
-Yellow-crowned night heron,I1111,167,7,,,,,,
-Blackbirds,ZT1,249,7,,,,,,
-Band-tailed pigeon,O2110,46,6,,,,,,
-Black-bellied plover,N5105,267,6,,,,,,
-Great egret,I1302,152,6,,,,,,
-White-tailed tropicbird,H1001,24,6,,,,,,
-Cackling goose,J2212,46,6,,,,,,
-Yellow-bellied sapsucker,X6102,230,6,,,,,,
-Wilson's phalarope,N6202,38,6,,,,,,
-White-faced ibis,I6107,23,6,,,,,,
-Laughing gull,NE114,766,6,,,,,,
-Purple martin,YI001,381,6,,,,,,
-Ring-necked pheasant,L4201,42,6,,,,,,
-Cedar waxwing,ZD102,742,6,,,,,,
-White-throated sparrow,ZX305,798,5,,,,,,
-Owls,R,183,5,,,,,,
-Pied-billed grebe,F1003,59,5,,,,,,
-Brant,J2209,52,5,,,,,,
-Bufflehead,J2142,43,5,,,,,,
-Common raven,YM1201,72,5,,,,,,
-Crows,YM11,93,5,,,,,,
-Western grebe,F1002,30,5,,,,,,
-Western sandpiper,N6016,316,5,,,,,,
-Sora,M7001,182,5,,,,,,
-Short-eared owl,R2004,836,5,,,,,,
-Hermit thrush,Z6014,635,5,,,,,,
-"Sandpipers, curlews, phalaropes, allies",N6,258,5,,,,,,
-Savannah sparrow,ZX303,1784,5,,,,,,
-Cliff swallow,YI009,3406,2,,,,,,
-Swallows,YI,1122,2,,,,,,
-Yellow-rumped warbler,ZS009,972,1,,,,,,
-Black kite,K3102,4,1,,,,,,
-Glaucous gull,NE139,47,1,,,,,,
-Bonin petrel,G2101,29,0,,,,,,
-McKay's bunting,ZX506,1,0,,,,,,
-Tree swallow,YI010,1215,0,,,,,,
-Zebra dove,O2212,355,0,,,,,,
+Canada goose,J2204,1102,200,Branta canadensis,2.8117,2.8117,2.8117,False,AVONET (Dunning)
+Red-tailed hawk,K3302,3548,198,Buteo jamaicensis,1.1012,1.1012,1.1012,False,AVONET (Dunning)
+Turkey vulture,K1002,1009,194,Cathartes aura,1.5182,1.5182,1.5182,False,AVONET (Dunning)
+Gulls,NE1,2274,131,,0.6894,0.198,1.6497,True,"AVONET; strike-weighted mean of 16 member species (FAA code NE1*, 91% of member strikes matched)"
+Mallard,J2109,1056,93,Anas platyrhynchos,0.8434,0.8434,0.8434,False,AVONET (Dunning)
+Black vulture,K1001,380,80,Coragyps atratus,1.8817,1.8817,1.8817,False,AVONET (Dunning)
+Mourning dove,O2205,14820,75,Zenaida macroura,0.1189,0.1189,0.1189,False,AVONET (Dunning)
+Hawks,K33,793,69,,1.0226,0.1306,1.4372,True,"AVONET; strike-weighted mean of 13 member species (FAA code K33*, 100% of member strikes matched)"
+American robin,Z6007,2496,61,Turdus migratorius,0.0785,0.0785,0.0785,False,AVONET (Dunning)
+Bald eagle,K3201,478,55,Haliaeetus leucocephalus,4.7006,4.7006,4.7006,False,AVONET (Dunning)
+Rock pigeon,O2111,3098,51,Columba livia,0.3542,0.3542,0.3542,False,AVONET (Dunning)
+Ducks,J21,323,49,,0.7859,0.3419,2.4158,True,"AVONET; strike-weighted mean of 32 member species (FAA code J21*, 96% of member strikes matched)"
+Osprey,K2001,577,45,Pandion haliaetus,1.4832,1.4832,1.4832,False,AVONET (Dunning)
+New World vultures,K1,187,43,,1.6176,1.5182,1.8817,True,"AVONET; strike-weighted mean of 2 member species (FAA code K1*, 100% of member strikes matched)"
+Northern pintail,J2104,264,39,Anas acuta,0.9446,0.9446,0.9446,False,AVONET (Dunning)
+European starling,YL001,4876,38,Sturnus vulgaris,0.0771,0.0771,0.0771,False,AVONET (Dunning)
+Herring gull,NE101,1236,38,Larus argentatus,1.091,1.091,1.091,False,AVONET (Dunning)
+Ring-billed gull,NE104,1645,37,Larus delawarensis,0.5163,0.5163,0.5163,False,AVONET (Dunning)
+White-headed gull complex,NE141,477,37,,1.0641,0.5163,1.6497,True,AVONET; unweighted mean of 7 species: Larus delawarensis; Larus argentatus; Larus californicus; Larus occidentalis; Larus glaucescens; Larus hyperboreus; Larus marinus
+American coot,M7005,443,36,Fulica americana,0.6367,0.6367,0.6367,False,AVONET (Dunning)
+Geese,J22,201,36,,2.7086,1.2779,2.8117,True,"AVONET; strike-weighted mean of 9 member species (FAA code J22*, 97% of member strikes matched)"
+Snow goose,J2202,124,34,Anser caerulescens,2.6362,2.6362,2.6362,False,AVONET (Dunning)
+Great blue heron,I1102,452,34,Ardea herodias,2.5234,2.5234,2.5234,False,AVONET (Dunning)
+Greater white-fronted goose,J2210,105,29,Anser albifrons,2.5064,2.5064,2.5064,False,AVONET (Dunning)
+Double-crested cormorant,H4105,208,25,Nannopterum auritum,1.8065,1.8065,1.8065,False,AVONET (Dunning)
+Killdeer,N5111,10003,24,Charadrius vociferus,0.0964,0.0964,0.0964,False,AVONET (Dunning)
+Sandhill crane,M4001,138,22,Antigone canadensis,4.2962,4.2962,4.2962,False,AVONET (Dunning)
+Gadwall,J2134,136,22,Mareca strepera,0.9156,0.9156,0.9156,False,AVONET (Dunning)
+Perching birds (y),Y,1817,19,,0.0408,0.0053,0.928,True,"AVONET; strike-weighted mean of 74 member species (FAA code Y*, 96% of member strikes matched)"
+Northern shoveler,J2131,148,19,Spatula clypeata,0.6126,0.6126,0.6126,False,AVONET (Dunning)
+American kestrel,K5114,8680,19,Falco sparverius,0.1146,0.1146,0.1146,False,AVONET (Dunning)
+American barn owl,R1101,1771,18,Tyto alba,0.4033,0.4033,0.4033,False,AVONET (Dunning)
+Great horned owl,R2203,384,17,Bubo virginianus,1.3545,1.3545,1.3545,False,AVONET (Updated_literature)
+Snowy owl,R2001,333,17,Bubo scandiacus,2.0288,2.0288,2.0288,False,AVONET (Dunning)
+Swainson's hawk,K3305,231,16,Buteo swainsoni,0.9466,0.9466,0.9466,False,AVONET (Dunning)
+Barn swallow,YI005,10879,16,Hirundo rustica,0.0179,0.0179,0.0179,False,AVONET (Dunning)
+Doves,O22,781,15,,0.1183,0.0354,0.2329,True,"AVONET; strike-weighted mean of 13 member species (FAA code O22*, 100% of member strikes matched)"
+Eastern meadowlark,ZT001,4847,15,Sturnella magna,0.0918,0.0918,0.0918,False,AVONET (Dunning)
+American wigeon,J2103,120,15,Mareca americana,0.7546,0.7546,0.7546,False,AVONET (Dunning)
+Horned lark,YH004,9026,15,Eremophila alpestris,0.0333,0.0333,0.0333,False,AVONET (Dunning)
+Western cattle egret,I1301,951,15,Bubulcus ibis,0.366,0.366,0.366,False,AVONET (Dunning)
+California gull,NE121,319,14,Larus californicus,0.6834,0.6834,0.6834,False,AVONET (Dunning)
+Blue-winged teal,J2107,102,14,Spatula discors,0.3594,0.3594,0.3594,False,AVONET (Dunning)
+Anhinga,H51,73,14,Anhinga anhinga,1.235,1.235,1.235,False,AVONET (Dunning)
+American white pelican,H2003,33,14,Pelecanus erythrorhynchos,5.6085,5.6085,5.6085,False,AVONET (Dunning)
+Peregrine falcon,K5102,548,14,Falco peregrinus,0.76,0.76,0.76,False,AVONET (Dunning)
+Lesser scaup,J2139,98,14,Aythya affinis,0.8195,0.8195,0.8195,False,AVONET (Dunning)
+Swainson's thrush,Z6004,967,13,Catharus ustulatus,0.0303,0.0303,0.0303,False,AVONET (Dunning)
+Glaucous-winged gull,NE106,188,12,Larus glaucescens,1.0565,1.0565,1.0565,False,AVONET (Dunning)
+Chimney swift,T1002,1993,11,Chaetura pelagica,0.0236,0.0236,0.0236,False,AVONET (Dunning)
+Western gull,NE120,181,11,Larus occidentalis,0.9228,0.9228,0.9228,False,AVONET (Dunning)
+Ruddy duck,J2140,121,11,Oxyura jamaicensis,0.6082,0.6082,0.6082,False,AVONET (Dunning)
+Ring-necked duck,J2112,64,11,Aythya collaris,0.7046,0.7046,0.7046,False,AVONET (Dunning)
+Green-winged teal,J2106,161,11,Anas crecca,0.3419,0.3419,0.3419,False,AVONET (Dunning)
+Wild turkey,L6001,97,11,Meleagris gallopavo,5.7914,5.7914,5.7914,False,AVONET (Dunning)
+Western meadowlark,ZT002,2702,11,Sturnella neglecta,0.1001,0.1001,0.1001,False,AVONET (Dunning)
+Broad-winged hawk,K3313,66,10,Buteo platypterus,0.4537,0.4537,0.4537,False,AVONET (Dunning)
+Brown pelican,H2002,62,10,Pelecanus occidentalis,3.4278,3.4278,3.4278,False,AVONET (Dunning)
+Snow goose/Ross's goose complex,J2216,47,10,,2.1361,1.636,2.6362,True,AVONET; unweighted mean of 2 species: Anser caerulescens; Anser rossii
+Varied thrush,Z6017,149,9,Ixoreus naevius,0.0775,0.0775,0.0775,False,AVONET (Dunning)
+Tundra swan,J2303,21,9,Cygnus columbianus,6.378,6.378,6.378,False,AVONET (Dunning)
+Western/Clark's grebe complex,F1009,37,9,,1.114,1.0909,1.137,True,AVONET; unweighted mean of 2 species: Aechmophorus occidentalis; Aechmophorus clarkii
+Wood duck,J2114,114,9,Aix sponsa,0.6576,0.6576,0.6576,False,AVONET (Dunning)
+Canvasback,J2136,27,8,Aythya valisineria,1.202,1.202,1.202,False,AVONET (Dunning)
+American crow,YM1102,483,8,Corvus brachyrhynchos,0.4488,0.4488,0.4488,False,AVONET (Dunning)
+Northern flicker,X6101,217,8,Colaptes auratus,0.1315,0.1315,0.1315,False,AVONET (Dunning)
+Sparrows,ZX3,2264,8,,0.0209,0.0109,0.0376,True,"AVONET; strike-weighted mean of 28 member species (FAA code ZX3*, 97% of member strikes matched)"
+Common loon,E1001,42,8,Gavia immer,4.9568,4.9568,4.9568,False,AVONET (Dunning)
+Yellow-billed cuckoo,Q2101,174,7,Coccyzus americanus,0.064,0.064,0.064,False,AVONET (Dunning)
+Rough-legged hawk,K3303,104,7,Buteo lagopus,0.9498,0.9498,0.9498,False,AVONET (Dunning)
+Pacific golden-plover,N5122,1109,7,Pluvialis fulva,0.1349,0.1349,0.1349,False,AVONET (Dunning)
+Franklin's gull,NE112,256,7,Leucophaeus pipixcan,0.28,0.28,0.28,False,AVONET (Dunning)
+Yellow-crowned night heron,I1111,167,7,Nyctanassa violacea,0.6817,0.6817,0.6817,False,AVONET (Dunning)
+Blackbirds,ZT1,249,7,,0.0477,0.0315,0.0627,True,"AVONET; strike-weighted mean of 7 member species (FAA code ZT1*, 100% of member strikes matched)"
+Band-tailed pigeon,O2110,46,6,Patagioenas fasciata,0.3663,0.3663,0.3663,False,AVONET (Dunning)
+Black-bellied plover,N5105,267,6,Pluvialis squatarola,0.25,0.25,0.25,False,AVONET (Dunning)
+Great egret,I1302,152,6,Ardea alba,0.8713,0.8713,0.8713,False,AVONET (Dunning)
+White-tailed tropicbird,H1001,24,6,Phaethon lepturus,0.328,0.328,0.328,False,AVONET (Dunning)
+Cackling goose,J2212,46,6,Branta hutchinsii,2.8117,2.8117,2.8117,False,AVONET (Dunning)
+Yellow-bellied sapsucker,X6102,230,6,Sphyrapicus varius,0.0503,0.0503,0.0503,False,AVONET (Dunning)
+Wilson's phalarope,N6202,38,6,Phalaropus tricolor,0.0594,0.0594,0.0594,False,AVONET (Dunning)
+White-faced ibis,I6107,23,6,Plegadis chihi,0.6169,0.6169,0.6169,False,AVONET (Dunning)
+Laughing gull,NE114,766,6,Leucophaeus atricilla,0.3074,0.3074,0.3074,False,AVONET (Dunning)
+Purple martin,YI001,381,6,Progne subis,0.0538,0.0538,0.0538,False,AVONET (Dunning)
+Ring-necked pheasant,L4201,42,6,Phasianus colchicus,1.1203,1.1203,1.1203,False,AVONET (Dunning)
+Cedar waxwing,ZD102,742,6,Bombycilla cedrorum,0.0316,0.0316,0.0316,False,AVONET (Dunning)
+White-throated sparrow,ZX305,798,5,Zonotrichia albicollis,0.0244,0.0244,0.0244,False,AVONET (Dunning)
+Owls,R,183,5,,0.5916,0.0599,2.0288,True,"AVONET; strike-weighted mean of 15 member species (FAA code R*, 100% of member strikes matched)"
+Pied-billed grebe,F1003,59,5,Podilymbus podiceps,0.4119,0.4119,0.4119,False,AVONET (Dunning)
+Brant,J2209,52,5,Branta bernicla,1.2779,1.2779,1.2779,False,AVONET (Dunning)
+Bufflehead,J2142,43,5,Bucephala albeola,0.3975,0.3975,0.3975,False,AVONET (Dunning)
+Common raven,YM1201,72,5,Corvus corax,0.928,0.928,0.928,False,AVONET (Dunning)
+Crows,YM11,93,5,,0.4471,0.2846,0.57,True,"AVONET; strike-weighted mean of 4 member species (FAA code YM11*, 100% of member strikes matched)"
+Western grebe,F1002,30,5,Aechmophorus occidentalis,1.137,1.137,1.137,False,AVONET (Dunning)
+Western sandpiper,N6016,316,5,Calidris mauri,0.0278,0.0278,0.0278,False,AVONET (Dunning)
+Sora,M7001,182,5,Porzana carolina,0.0748,0.0748,0.0748,False,AVONET (Dunning)
+Short-eared owl,R2004,836,5,Asio flammeus,0.3226,0.3226,0.3226,False,AVONET (Dunning)
+Hermit thrush,Z6014,635,5,Catharus guttatus,0.0301,0.0301,0.0301,False,AVONET (Dunning)
+"Sandpipers, curlews, phalaropes, allies",N6,258,5,,0.0949,0.0229,0.803,True,"AVONET; strike-weighted mean of 40 member species (FAA code N6*, 100% of member strikes matched)"
+Savannah sparrow,ZX303,1784,5,Passerculus sandwichensis,0.02,0.02,0.02,False,AVONET (Dunning)
+Cliff swallow,YI009,3406,2,Petrochelidon pyrrhonota,0.0216,0.0216,0.0216,False,AVONET (Dunning)
+Swallows,YI,1122,2,,0.0194,0.0097,0.0538,True,"AVONET; strike-weighted mean of 13 member species (FAA code YI*, 100% of member strikes matched)"
+Yellow-rumped warbler,ZS009,972,1,Setophaga coronata,0.0119,0.0119,0.0119,False,AVONET (Dunning)
+Black kite,K3102,4,1,Milvus migrans,0.7341,0.7341,0.7341,False,AVONET (Dunning)
+Glaucous gull,NE139,47,1,Larus hyperboreus,1.529,1.529,1.529,False,AVONET (Dunning)
+Bonin petrel,G2101,29,0,Pterodroma hypoleuca,0.176,0.176,0.176,False,AVONET (Dunning)
+McKay's bunting,ZX506,1,0,Plectrophenax hyperboreus,0.0545,0.0545,0.0545,False,AVONET (Dunning)
+Tree swallow,YI010,1215,0,Tachycineta bicolor,0.0212,0.0212,0.0212,False,AVONET (Dunning)
+Zebra dove,O2212,355,0,Geopelia striata,0.0566,0.0566,0.0566,False,AVONET (Dunning)
