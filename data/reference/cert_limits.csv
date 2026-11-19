@@ -1,5 +1,7 @@
-part,strike_columns,limit_lb,limit_kg,regulation,effective_year,notes
-airframe,NOSE;RAD;WING_ROT;FUSE,4,1.81,14 CFR 25.571,,UNVERIFIED - from memory; confirm text and speed condition in eCFR
-windshield,WINDSHLD,4,1.81,14 CFR 25.775,,UNVERIFIED - from memory; confirm in eCFR
-tail,TAIL,8,3.63,14 CFR 25.631,,UNVERIFIED - from memory; confirm in eCFR
-engine,ENG1;ENG2;ENG3;ENG4,4,1.81,14 CFR 33.76,,UNVERIFIED - large single bird is 4/6/8 lb depending on inlet area; 4 lb is the floor; also medium-flock and small-bird tests
+part,strike_columns,aircraft,limit_kg,limit_lb,requirement,regulation,since,notes
+airframe,NOSE;RAD;WING_ROT;FUSE,transport airplane,1.81,4,continued safe flight,14 CFR 25.571(e)(1),1978,"Verified eCFR 2026-11-17. Speed Vc at sea level or 0.85Vc at 8,000 ft. Added by Amdt. 25-45 (1978)."
+windshield,WINDSHLD,transport airplane,1.81,4,no penetration,14 CFR 25.775(b),,"Verified eCFR 2026-11-17. Speed Vc at sea level. Section dates from 1964, amended 1970 and 1976; year the 4-lb text took effect not confirmed."
+tail,TAIL,transport airplane,3.63,8,continued safe flight,14 CFR 25.631,1970,"Verified eCFR 2026-11-17. Empennage; speed Vc at sea level. Amdt. 25-23 (1970)."
+engine,ENG1;ENG2;ENG3;ENG4,turbine engine,1.85,4.07,no fire/uncontained failure; safe shutdown allowed,14 CFR 33.76(b),2000,"Verified eCFR 2026-11-17. Large single bird mass depends on inlet throat area: 1.85 kg (<1.35 m2), 2.75 kg (1.35-3.90 m2), 3.65 kg (>=3.90 m2); inlet area not in strike data so 1.85 kg is the floor. Also medium flocking birds 0.35-1.15 kg (keep 50%+ thrust) and large flocking bird 1.85-2.50 kg for inlets >=2.5 m2 (added 2007)."
+windshield,WINDSHLD,small airplane level 4,0.91,2,no penetration,14 CFR 23.2320(b),,Verified eCFR 2026-11-17. Level 4 (10-19 seats) Part 23 airplanes only; speed = max approach flap speed. Lower levels have no bird requirement.
+all,NOSE;RAD;WINDSHLD;WING_ROT;FUSE;TAIL;PROP;LG,transport rotorcraft,1.0,2.2,continued safe flight (Cat A) / safe landing (Cat B),14 CFR 29.631,1996,Verified eCFR 2026-11-17. Speed VNE or VH up to 8000 ft. No equivalent section (27.631) exists for normal-category rotorcraft.

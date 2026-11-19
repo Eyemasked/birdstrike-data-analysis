@@ -128,3 +128,60 @@ and compares every cell against the Parquet file. It should end with `RESULT: PA
   numeric analysis.
 - Reporting strikes to the FAA is voluntary, so counts reflect reporting effort as
   well as actual strikes, especially before about 2009.
+- From 2016 the FAA grades most damaging strikes `M?` (damage of uncertain
+  severity) instead of `M`/`S`, so counts of substantial damage drop sharply after
+  2015. The per-part `DAM_*` flags stay consistent. `SIZE` is assigned from the
+  species, not reported by pilots.
+
+## Part 2: bird mass vs. certification limits
+
+**Question:** do the birds that damage aircraft weigh more than each part was
+certified to withstand, and is that getting more common?
+
+```sh
+uv run scripts/build_species_list.py      # once: seeds data/reference/species_mass.csv
+uv run python -I scripts/fill_species_mass.py data/external/AVONET2_eBird.csv \
+    data/external/ebird_taxonomy_2021.csv data/external/ebird_taxonomy_2026.csv
+uv run mass_vs_cert.py                    # tables to stdout, figures/mass_*.png
+```
+
+| File | Contents |
+|---|---|
+| `data/reference/cert_limits.csv` | Bird-strike limit per aircraft part, checked against the eCFR on 2026-11-17 (text in `data/external/ecfr/`) |
+| `data/reference/species_mass.csv` | Body mass for the 109 bird species/groups in 89% of identified damaging strikes, 2009–2025 |
+| `data/external/avonet/AVONET_Supplementary_dataset_1.xlsx` | Original AVONET workbook from figshare (all sheets) |
+| `data/external/AVONET2_eBird.csv` | Its `AVONET2_eBird` sheet: species averages, eBird 2021 taxonomy (masses mostly from Dunning 2008) |
+| `data/external/ebird_taxonomy_*.csv` | eBird/Clements taxonomy, 2021 (AVONET's) and current, from the eBird API |
+
+Method notes:
+
+- **Aircraft:** airplanes over 5,700 kg (`AC_MASS` 3–5) stand in for the
+  transport category (14 CFR Part 25). Engine results use turbine engines only.
+- **Outcomes:** the standards require continued safe flight, not "no damage".
+  The main outcome is *part damaged and flight affected* (aborted take-off,
+  precautionary landing or engine shutdown). Substantial/destroyed is checked on
+  2009–2015 only (see the grading note above).
+- **Groups:** rows such as "Gulls" use the FAA's nested species codes (gulls are
+  `NE1*`). Mass is a strike-weighted mean of member species, with min/max kept for
+  robustness checks.
+- **Engines:** the large-bird limit depends on inlet area (1.85, 2.75 or 3.65 kg),
+  which the strike data doesn't record. The 1.85 kg floor is used.
+
+Sources:
+
+- Tobias, J. A. et al. (2022). AVONET: morphological, ecological and geographical
+  data for all birds. *Ecology Letters* 25, 581–597. doi:10.1111/ele.13898 (CC BY 4.0).
+  Workbook "AVONET Supplementary dataset 1.xlsx" from
+  [figshare](https://doi.org/10.6084/m9.figshare.16586228.v7), saved as
+  `data/external/avonet/AVONET_Supplementary_dataset_1.xlsx` (MD5
+  `1445afdcfb6df784010c2ca034544bc8`, matches figshare's checksum). The CSV is its
+  `AVONET2_eBird` sheet exported with pandas. figshare blocks scripted downloads,
+  so the workbook was downloaded in a browser.
+- eBird/Clements taxonomy: `https://api.ebird.org/v2/ref/taxonomy/ebird?fmt=csv&version=2021`
+- 14 CFR 25.571(e), 25.631, 25.775(b), 33.76, 23.2320(b), 29.631 via
+  [eCFR](https://www.ecfr.gov/).
+
+Limitations: half of strikes to transport airplanes are by unidentified birds;
+mass is a species average, not the struck bird's weight; `AC_MASS` only
+approximates certification category; the data has no aircraft build year, so
+planes certified before a rule took effect are included; reporting is voluntary.
