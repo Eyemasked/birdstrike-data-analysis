@@ -146,6 +146,16 @@ def print_ranking(r: pd.DataFrame) -> None:
     show = show.rename(columns={"ops": "ops (M)", "commercial_share": "% airline+taxi", "ratio": "× national",
                                 "strike_rate_10k": "all strikes /10k ops"})  # fmt: skip
     print(show.round(2).to_string(index=False))
+    show.insert(0, "rank", range(1, len(show) + 1))
+    txt = TABLE_DIR / "airport_top20.txt"
+    txt.write_text(
+        f"Top 20 towered airports by damaging wildlife strikes per 100,000 operations, {RECENT}–{END}\n"
+        f"Ranked: ≥{MIN_OPS:,} operations and ≥{MIN_DAMAGING} damaging strikes ({len(ranked)} airports). "
+        f"National rate: {PER * national:.2f} per 100k operations.\n"
+        "Damaging = damage level M?, M, S or D. Source: airport_rates.py\n\n"
+        + show.round(2).to_string(index=False) + "\n"
+    )
+    print(f"  saved {txt.relative_to(ROOT)}")
     out = ranked[cols].rename(columns={"ops": "total_ops", "commercial_share": "pct_airline_taxi_ops",
                                        "damaging": "damaging_strikes", "rate": "damaging_per_100k_ops",
                                        "ratio": "times_national_rate", "strike_rate_10k": "all_strikes_per_10k_ops"})  # fmt: skip
