@@ -1,0 +1,15 @@
+period,airport_type,deer_strikes,all_strikes,deer_per_10k_strikes
+1995–1999,No scheduled service,135,1279,1055.512
+1995–1999,Scheduled airline service,104,11335,91.751
+2000–2004,No scheduled service,127,1699,747.499
+2000–2004,Scheduled airline service,74,17027,43.460
+2005–2009,No scheduled service,101,1680,601.190
+2005–2009,Scheduled airline service,33,20442,16.143
+2010–2014,No scheduled service,108,2156,500.928
+2010–2014,Scheduled airline service,17,25922,6.558
+2015–2019,No scheduled service,97,2961,327.592
+2015–2019,Scheduled airline service,17,30704,5.537
+2020–2024,No scheduled service,103,3572,288.354
+2020–2024,Scheduled airline service,11,32685,3.365
+2025–2025,No scheduled service,30,908,330.396
+2025–2025,Scheduled airline service,4,10139,3.945

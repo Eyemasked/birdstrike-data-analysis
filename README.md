@@ -224,3 +224,56 @@ Limitations: half of strikes to transport airplanes are by unidentified birds;
 mass is a species average, not the struck bird's weight; `AC_MASS` only
 approximates certification category; the data has no aircraft build year, so
 planes certified before a rule took effect are included; reporting is voluntary.
+
+## Part 3: strike rates by airport, and deer
+
+**Question:** which airports have more damaging strikes than their traffic
+explains, and do airport wildlife programs keep deer off runways?
+
+```sh
+uv run --with lxml python -I scripts/build_airport_ops.py \
+    data/external/opsnet/atads_airport_ops_2009_2025.html \
+    data/external/ourairports/airports.csv   # once: builds data/reference/airport_ops.csv
+uv run airport_rates.py                       # tables to stdout and findings/part3/*.csv, charts to figures/
+```
+
+Each table is also saved as a CSV in `findings/part3/`, ready to open in Excel or
+Google Sheets. `airport_ranking.csv` lists all 107 ranked airports and
+`airport_change.csv` all 103 before/after airports (the printout shows only the
+top rows).
+
+Findings are in [`findings/part3.md`](findings/part3.md).
+
+| Figure | Contents |
+|---|---|
+| `figures/airport_top_rates.png` | The 15 towered airports with the highest damaging-strike rates, 2016–2025 |
+| `figures/airport_rate_trend.png` | National strike and damaging-strike rates per operation, 2009–2025 |
+| `figures/ground_species.png` | Damaging land-mammal strikes by species |
+| `figures/deer_by_airport_type.png` | Deer strikes at airports with vs. without scheduled airline service, 1995–2025 |
+
+| File | Contents |
+|---|---|
+| `data/reference/airport_ops.csv` | Take-offs + landings per towered airport and year, 2009–2025, with ICAO code, name, state |
+| `data/external/opsnet/atads_airport_ops_2009_2025.html` | FAA ATADS Airport Operations standard report ([OPSNET](https://aspm.faa.gov/opsnet/sys/Airport.asp)) |
+| `data/external/ourairports/airports.csv` | [OurAirports](https://ourairports.com/data/) airport list (public domain): FAA → ICAO codes, scheduled service |
+
+Method notes:
+
+- **Rates:** damaging strikes (`M?`, `M`, `S`, `D`) per 100,000 operations.
+  Damaging strikes are used instead of all strikes because total counts depend
+  on how hard each airport searches for and reports strikes.
+- **Ranking:** 2016–2025; only airports with ≥500,000 operations and ≥10
+  damaging strikes are ranked. Each is compared to the national rate as a
+  plain ratio ("× national").
+- **Before/after:** 2009–2015 vs. 2016–2025 for each airport.
+- **Deer:** airports are split by whether they have scheduled airline service
+  (OurAirports). Those fall under 14 CFR Part 139, which requires wildlife
+  hazard management (revised 2004, when the FAA also issued deer-fencing
+  guidance, CertAlert 04-16). Deer strikes are counted per 10,000 reported
+  strikes to adjust for each group's reporting effort.
+
+Limitations: ATADS covers towered airports only, and only while the tower is
+open, so untowered airports (15% of damaging strikes) aren't ranked; 22% of
+strikes have no airport; scheduled service is today's status, not historical;
+most of the deer decline at airline airports came before 2004, so it can't be
+credited to the 2004 rule alone.
