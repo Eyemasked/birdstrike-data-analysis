@@ -147,13 +147,18 @@ def print_ranking(r: pd.DataFrame) -> None:
                                 "strike_rate_10k": "all strikes /10k ops"})  # fmt: skip
     print(show.round(2).to_string(index=False))
     show.insert(0, "rank", range(1, len(show) + 1))
-    txt = TABLE_DIR / "airport_top20.txt"
+    md = show.apply(lambda c: c.map("{:.2f}".format) if c.dtype.kind == "f" else c.astype(str))
+    md["name"] = md.name.str.replace("|", "\\|")
+    rows = ["| " + " | ".join(md.columns) + " |", "|" + "|".join("---" if c in ("faa_id", "name", "state") else "--:" for c in md.columns) + "|"]
+    rows += ["| " + " | ".join(r) + " |" for r in md.itertuples(index=False)]
+    txt = TABLE_DIR / "airport_top20.md"
     txt.write_text(
-        f"Top 20 towered airports by damaging wildlife strikes per 100,000 operations, {RECENT}–{END}\n"
-        f"Ranked: ≥{MIN_OPS:,} operations and ≥{MIN_DAMAGING} damaging strikes ({len(ranked)} airports). "
-        f"National rate: {PER * national:.2f} per 100k operations.\n"
-        "Damaging = damage level M?, M, S or D. Source: airport_rates.py\n\n"
-        + show.round(2).to_string(index=False) + "\n"
+        f"# Top 20 towered airports by damaging-strike rate, {RECENT}–{END}\n\n"
+        f"Damaging wildlife strikes (damage level `M?`, `M`, `S` or `D`) per 100,000 take-offs and landings. "
+        f"Ranked: airports with ≥{MIN_OPS:,} operations and ≥{MIN_DAMAGING} damaging strikes ({len(ranked)} airports). "
+        f"National rate: {PER * national:.2f} per 100k operations. Made by `airport_rates.py`; "
+        "all 107 airports are in `airport_ranking.csv`.\n\n"
+        + "\n".join(rows) + "\n"
     )
     print(f"  saved {txt.relative_to(ROOT)}")
     out = ranked[cols].rename(columns={"ops": "total_ops", "commercial_share": "pct_airline_taxi_ops",
